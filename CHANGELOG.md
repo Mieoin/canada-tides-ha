@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-02
+
+### Changed
+
+- `hacs.json` declares the country (`CA`), as the Marketplace catalog asks of country-specific repositories.
+
 ## [0.1.0] - 2026-12-02
 
 ### Added
