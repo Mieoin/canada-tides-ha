@@ -1,0 +1,56 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose a station",
+        "description": "Stations of the Canadian Hydrographic Service nearest to your home location, closest first. A gauge measures the water level every minute; tide predictions give the high and low tides. The nearest gauge that reported in the last hour is preselected. To use a station further away, type its 5-digit code (see tides.gc.ca).\n\nThe data is not to be used for navigation.",
+        "data": {
+          "station": "Station"
+        },
+        "data_description": {
+          "station": "Name, code, distance from home and what the station provides."
+        }
+      }
+    },
+    "error": {
+      "unknown_station": "No station with this code has data. Pick one from the list or check the code on tides.gc.ca."
+    },
+    "abort": {
+      "already_configured": "This station is already set up.",
+      "cannot_connect": "The Fisheries and Oceans Canada water level service could not be reached. Try again later.",
+      "no_stations": "The water level service listed no stations. Try again later."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "water_level": {
+        "name": "Water level"
+      },
+      "predicted_water_level": {
+        "name": "Predicted water level"
+      },
+      "surge": {
+        "name": "Surge"
+      },
+      "tide": {
+        "name": "Tide",
+        "state": {
+          "rising": "Rising",
+          "falling": "Falling"
+        }
+      },
+      "next_high_tide": {
+        "name": "Next high tide"
+      },
+      "next_high_tide_height": {
+        "name": "Next high tide height"
+      },
+      "next_low_tide": {
+        "name": "Next low tide"
+      },
+      "next_low_tide_height": {
+        "name": "Next low tide height"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "domain": "canada_tides",
+  "name": "Canada Tides",
+  "categories": [
+    "weather_alerts.forecasts"
+  ],
+  "codeowners": [
+    "@Mieoin"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/Mieoin/canada-tides-ha",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Mieoin/canada-tides-ha/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

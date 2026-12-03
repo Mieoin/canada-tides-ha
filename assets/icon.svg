@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Original artwork for the canada-tides-ha integration: a crescent moon over two waves (the moon drives the tides). -->
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#29B6F6"/>
+      <stop offset="1" stop-color="#01579B"/>
+    </linearGradient>
+    <linearGradient id="swell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B3E5FC"/>
+      <stop offset="1" stop-color="#4FC3F7"/>
+    </linearGradient>
+    <mask id="crescent">
+      <rect width="256" height="256" fill="#fff"/>
+      <circle cx="196" cy="42" r="44" fill="#000"/>
+    </mask>
+  </defs>
+  <circle cx="168" cy="66" r="52" fill="#FFCA28" mask="url(#crescent)"/>
+  <path fill="url(#swell)" d="M4 150 C34 122 64 122 94 146 C124 170 154 170 184 146 C210 125 234 124 252 136
+    L252 232 L4 232 Z"/>
+  <path fill="url(#sea)" d="M4 190 C30 166 58 164 88 186 C118 208 148 208 178 186 C206 166 232 164 252 178
+    L252 236 Q252 252 236 252 L20 252 Q4 252 4 236 Z"/>
+</svg>

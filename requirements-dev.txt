@@ -1,0 +1,13 @@
+# Development and test dependencies, pinned.
+#
+# Python 3.14 (Home Assistant 2026.x needs >= 3.14.2):
+#   uv venv .venv --python 3.14 && uv pip install --python .venv/bin/python -r requirements-dev.txt
+#
+# pytest-homeassistant-custom-component pins Home Assistant itself. 0.13.375 = HA 2026.10.4, the newest
+# release of the harness at the time of writing (none for 2026.11 yet); the integration runs on 2026.11.3.
+# The integration has no requirements of its own (aiohttp comes with Home Assistant).
+pytest-homeassistant-custom-component==0.13.375
+
+# Lint and type checks
+ruff==0.14.9
+mypy==1.19.1

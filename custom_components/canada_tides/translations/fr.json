@@ -1,0 +1,56 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choisir une station",
+        "description": "Stations du Service hydrographique du Canada les plus proches de votre domicile, de la plus proche à la plus éloignée. Un marégraphe mesure le niveau d'eau chaque minute; les prédictions donnent les pleines et basses mers. Le marégraphe le plus proche ayant transmis une mesure dans la dernière heure est présélectionné. Pour une station plus éloignée, tapez son code à 5 chiffres (voir marees.gc.ca).\n\nCes données ne doivent pas être utilisées pour la navigation.",
+        "data": {
+          "station": "Station"
+        },
+        "data_description": {
+          "station": "Nom, code, distance du domicile et données offertes."
+        }
+      }
+    },
+    "error": {
+      "unknown_station": "Aucune station ayant des données ne porte ce code. Choisissez-en une dans la liste ou vérifiez le code sur marees.gc.ca."
+    },
+    "abort": {
+      "already_configured": "Cette station est déjà configurée.",
+      "cannot_connect": "Le service des niveaux d'eau de Pêches et Océans Canada est injoignable. Réessayez plus tard.",
+      "no_stations": "Le service des niveaux d'eau n'a fourni aucune station. Réessayez plus tard."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "water_level": {
+        "name": "Niveau d'eau"
+      },
+      "predicted_water_level": {
+        "name": "Niveau d'eau prédit"
+      },
+      "surge": {
+        "name": "Surcote"
+      },
+      "tide": {
+        "name": "Marée",
+        "state": {
+          "rising": "Montante",
+          "falling": "Descendante"
+        }
+      },
+      "next_high_tide": {
+        "name": "Prochaine pleine mer"
+      },
+      "next_high_tide_height": {
+        "name": "Hauteur de la prochaine pleine mer"
+      },
+      "next_low_tide": {
+        "name": "Prochaine basse mer"
+      },
+      "next_low_tide_height": {
+        "name": "Hauteur de la prochaine basse mer"
+      }
+    }
+  }
+}

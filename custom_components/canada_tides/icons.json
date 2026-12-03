@@ -1,0 +1,34 @@
+{
+  "entity": {
+    "sensor": {
+      "water_level": {
+        "default": "mdi:waves"
+      },
+      "predicted_water_level": {
+        "default": "mdi:wave"
+      },
+      "surge": {
+        "default": "mdi:waves-arrow-up"
+      },
+      "tide": {
+        "default": "mdi:wave",
+        "state": {
+          "rising": "mdi:arrow-up-bold",
+          "falling": "mdi:arrow-down-bold"
+        }
+      },
+      "next_high_tide": {
+        "default": "mdi:waves-arrow-up"
+      },
+      "next_high_tide_height": {
+        "default": "mdi:waves-arrow-up"
+      },
+      "next_low_tide": {
+        "default": "mdi:waves"
+      },
+      "next_low_tide_height": {
+        "default": "mdi:waves"
+      }
+    }
+  }
+}
