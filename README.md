@@ -35,8 +35,8 @@ report again; the predictions keep working. If the service is down, the highs an
 ## Installation
 
 **Marketplace** (built into Home Assistant 2026.11 and later; HACS on older versions): **Settings →
-Marketplace**, add this repository by its link (type *Integration*), install *Canada Tides*, and
-restart Home Assistant.
+Marketplace**, search for *Canada Tides*, install it, and restart Home Assistant. If your Marketplace
+doesn't list it yet, add this repository by its link (type *Integration*) and install it from there.
 
 **By hand:** copy `custom_components/canada_tides` into your Home Assistant `config/custom_components/`
 folder and restart.

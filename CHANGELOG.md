@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- README: install from the Marketplace by searching for *Canada Tides* (it is in the default catalog
+  now); adding the repository by its link stays as a fallback.
+
 ## [0.1.1] - 2026-12-02
 
 ### Changed
